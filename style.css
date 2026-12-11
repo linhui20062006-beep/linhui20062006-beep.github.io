@@ -1,0 +1,58 @@
+.hero{
+   width: 100%;
+   /* w200 */
+   height: 100vh;
+   /* h200 */
+   background-color: beige;
+   background-image: url(images\ \(9\).jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+   background-size: cover; 
+
+}
+
+body{
+   margin: 0;
+   /* m0 */
+   /* 移除白邊 */
+
+}
+h1{
+   color: #ffee00; 
+   font-size: 45px;
+   text-align: right;
+   text-decoration: underline #0c2d6b ;
+   /* underline底線、overline頂線、line-through刪除線 */
+   letter-spacing: 50px;
+   text-shadow: -50px 10px 30px #50a164 ;
+   font-family: "Luckiest Guy","WDXL Lubrifont SC", sans-serif;
+   /* 中英文混用的時候，英文放第一、中文放第二 */
+   font-weight:400;
+
+}
+p{
+   font-size: 20px;
+   line-height:1.5;
+   font-family: "Luckiest Guy", cursive;
+}
+h2{
+   color: aqua;
+}
+#cat{
+   color: blue;
+}
+
+.ant{
+   color: blueviolet !important;
+}
+.yellow{
+   color: #eaff73;
+}
+.large{
+   font-size: 150px;
+}
+h2{
+   color: #703a3a;
+}
+
